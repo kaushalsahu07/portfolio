@@ -130,7 +130,7 @@ function About() {
                   </a>
                   <a
                     className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-[#0A66C2] hover:text-[#0A66C2] hover:shadow-[0_0_20px_rgba(10,102,194,0.2)]"
-                    href="https://www.linkedin.com/in/kaushalsahu07/"
+                    href="https://www.linkedin.com/in/sahukaushal"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -142,7 +142,7 @@ function About() {
                   </a>
                   <a
                     className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-[#E1306C] hover:text-[#E1306C] hover:shadow-[0_0_20px_rgba(225,48,108,0.2)]"
-                    href="https://www.instagram.com/cd.kaushal/"
+                    href="https://www.instagram.com/cdkaushal/"
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -154,7 +154,7 @@ function About() {
                   </a>
                   <a
                     className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-neutral-500 hover:text-white hover:shadow-[0_0_20px_rgba(255,255,255,0.08)]"
-                    href="https://x.com/kaushalsahu_07"
+                    href="https://x.com/kaushalrsahu"
                     target="_blank"
                     rel="noreferrer"
                   >
