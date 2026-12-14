@@ -9,8 +9,6 @@ import Project2Webp from "../assets/project-2.webp";
 import Project2Avif from "../assets/project-2.avif";
 import Project3Webp from "../assets/project-3.webp";
 import Project3Avif from "../assets/project-3.avif";
-import Project4Webp from "../assets/project-4.webp";
-import Project4Avif from "../assets/project-4.avif";
 import Project5Webp from "../assets/project-5.webp";
 import Project5Avif from "../assets/project-5.avif";
 
@@ -43,7 +41,7 @@ function Project() {
             imgAvif={Project5Avif}
             title="SkictyNote"
             description="A simple and lightweight AI React.js Notes App that lets you create, view, edit, and delete notes"
-            link="https://skictynote.netlify.app/"
+            link="https://skictynote.sahukaushal.tech/"
             github="https://github.com/kaushalsahu07/notes"
             react={true}
             javascript={true}
@@ -56,7 +54,7 @@ function Project() {
             title="Zora Ai - Chatbot"
             description="A modern, customizable React chatbot with real-time messaging and a responsive UI."
             bondText=""
-            link="https://zorai.netlify.app/"
+            link="https://zora.sahukaushal.tech/"
             github="https://github.com/kaushalsahu07/chatbot"
             react={true}
             javascript={true}
@@ -74,18 +72,6 @@ function Project() {
             css={true}
             javascript={true}
             tailwindcss={true}
-          />
-          <Box
-            img={Project4Webp}
-            imgWebp={Project4Webp}
-            imgAvif={Project4Avif}
-            title="DeliveryPartner"
-            description="DeliveryPartner is a web template designed for businesses that offer delivery services. It provides a customizable."
-            link="https://kaushalsahu07.github.io/DeliveryPartner/"
-            github="https://github.com/kaushalsahu07/DeliveryPartner"
-            html={true}
-            css={true}
-            javascript={true}
           />
         </div>
       </div>

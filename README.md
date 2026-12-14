@@ -82,7 +82,7 @@ For inquiries or collaboration opportunities, feel free to reach out:
 - **GitHub:** [@kaushalsahu07](https://github.com/kaushalsahu07)
 - **LinkedIn:** [@kaushalsahu07](https://www.linkedin.com/in/sahukaushal)
 - **Instagram:** [@cd.kaushal](https://www.instagram.com/cdkaushal)
-- **X/Twitter:** [@kaushalsahu_07](https://x.com/kaushalsahu_07)
+- **X/Twitter:** [@kaushalsahu_07](https://x.com/kaushalrsahu)
 
 ## Design Preview
 

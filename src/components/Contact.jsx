@@ -155,7 +155,7 @@ export default function Contact() {
               </a>
               <a
                 className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
-                href="https://www.linkedin.com/in/kaushalsahu07/"
+                href="https://www.linkedin.com/in/sahukaushal/"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -163,7 +163,7 @@ export default function Contact() {
               </a>
               <a
                 className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
-                href="https://www.instagram.com/cd.kaushal/"
+                href="https://www.instagram.com/cdkaushal/"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -171,7 +171,7 @@ export default function Contact() {
               </a>
               <a
                 className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
-                href="https://x.com/kaushalsahu_07"
+                href="https://x.com/kaushalrsahu"
                 target="_blank"
                 rel="noreferrer"
               >
