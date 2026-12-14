@@ -15,4 +15,4 @@ User-agent: anthropic-ai
 Allow: /
 
 # Sitemap location
-Sitemap: https://kaushalsahu.tech/sitemap.xml
+Sitemap: https://sahukaushal.tech/sitemap.xml

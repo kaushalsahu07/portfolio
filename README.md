@@ -2,7 +2,7 @@
 
 A modern, responsive portfolio website showcasing projects and skills as a web developer. Built with React, Vite, and TypeScript for optimal performance and developer experience.
 
-**Live Demo:** [kaushalsahu.tech](https://www.kaushalsahu.tech/)
+**Live Demo:** [sahukaushal.tech](https://www.sahukaushal.tech/)
 
 ## Features
 
@@ -63,23 +63,12 @@ Preview the production build:
 npm run preview
 ```
 
-## Deployment
-
-This project is ready for deployment. It's currently deployed on GitHub Pages:
-
-```bash
-npm run deploy
-```
-
-Make sure to update the `homepage` field in `package.json` with your own domain.
-
 ## Available Scripts
 
 - `npm run dev` - Start development server
 - `npm run build` - Build for production
 - `npm run preview` - Preview production build locally
 - `npm run lint` - Run ESLint
-- `npm run deploy` - Deploy to GitHub Pages
 
 ## License
 
@@ -91,9 +80,9 @@ For inquiries or collaboration opportunities, feel free to reach out:
 
 - **Email:** kaushalsahu.me@gmail.com
 - **GitHub:** [@kaushalsahu07](https://github.com/kaushalsahu07)
-- **LinkedIn:** [@kaushalsahu07](https://www.linkedin.com/in/kaushalsahu07)
-- **Instagram:** [@cd.kaushal](https://www.instagram.com/cd.kaushal?igsh=cTVram1ia3Vvamxz)
-- **X/Twitter:** [@kaushalsahu_07](https://x.com/kaushalsahu_07?t=7nk-jApWrJkgW6YwklJZWQ&s=09)
+- **LinkedIn:** [@kaushalsahu07](https://www.linkedin.com/in/sahukaushal)
+- **Instagram:** [@cd.kaushal](https://www.instagram.com/cdkaushal)
+- **X/Twitter:** [@kaushalsahu_07](https://x.com/kaushalsahu_07)
 
 ## Design Preview
 
