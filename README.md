@@ -84,10 +84,6 @@ For inquiries or collaboration opportunities, feel free to reach out:
 - **Instagram:** [@cd.kaushal](https://www.instagram.com/cdkaushal)
 - **X/Twitter:** [@kaushalsahu_07](https://x.com/kaushalrsahu)
 
-## Design Preview
-
-![linkedin-1](https://github.com/user-attachments/assets/bebfa759-2f3a-4771-81bb-196c0d42b79d)
-
 ---
 
 Made with ❤️ by Kaushal Sahu
