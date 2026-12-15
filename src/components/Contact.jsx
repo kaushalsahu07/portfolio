@@ -2,13 +2,14 @@ import React, { useState } from "react";
 import grid from "../assets/grid.svg";
 import "../index.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faPaperPlane } from "@fortawesome/free-regular-svg-icons";
+import { faPaperPlane, faEnvelope } from "@fortawesome/free-regular-svg-icons";
 import {
   faGithub,
   faLinkedin,
   faInstagram,
-  faXTwitter,
+  faXTwitter
 } from "@fortawesome/free-brands-svg-icons";
+import { links } from "./ui/Links";
 
 export default function Contact() {
   const [result, setResult] = useState("");
@@ -147,7 +148,7 @@ export default function Contact() {
             <div className="flex justify-center items-center z-10 gap-2">
               <a
                 className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
-                href="https://github.com/kaushalsahu07"
+                href={links.github}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -155,7 +156,7 @@ export default function Contact() {
               </a>
               <a
                 className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
-                href="https://www.linkedin.com/in/sahukaushal/"
+                href={links.linkedin}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -163,7 +164,7 @@ export default function Contact() {
               </a>
               <a
                 className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
-                href="https://www.instagram.com/cdkaushal/"
+                href={links.instagram}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -171,11 +172,19 @@ export default function Contact() {
               </a>
               <a
                 className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
-                href="https://x.com/kaushalrsahu"
+                href={links.x}
                 target="_blank"
                 rel="noreferrer"
               >
                 <FontAwesomeIcon icon={faXTwitter} />
+              </a>
+              <a
+                className="w-[2rem] h-[2rem] flex justify-center items-center text-amber-50 border-2 border-amber-50 bg-[var(--color-bg)] rounded-[10px]"
+                href={`mailto:${links.email}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <FontAwesomeIcon icon={faEnvelope} />
               </a>
             </div>
           </div>

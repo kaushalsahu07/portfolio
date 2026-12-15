@@ -1,0 +1,16 @@
+export const links = {
+  github: "https://github.com/kaushalsahu07",
+  linkedin: "https://linkedin.com/in/sahukaushal",
+  x: "https://x.com/kaushalrsahu",
+  email: "kaushalsahu.me@gmail.com",
+  portfolio: "https://sahukaushal.tech",
+  instagram: "https://instagram.com/cdkaushal",
+  weatherApp: "https://weather.sahukaushal.tech/",
+  weatherAppGithub: "https://github.com/kaushalsahu07/weatherapp",
+  skictyNote: "https://skictynote.sahukaushal.tech/",
+  skictyNoteGithub: "https://github.com/kaushalsahu07/notes",
+  zora: "https://zora.sahukaushal.tech/",
+  zoraGithub: "https://github.com/kaushalsahu07/chatbot",
+  elecar: "https://kaushalsahu07.github.io/elecar/code/index.html",
+  elecarGithub: "https://github.com/kaushalsahu07/elecar",
+};

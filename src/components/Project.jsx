@@ -1,6 +1,7 @@
 import React from "react";
 import "../index.css";
 import Box from "./ui/box";
+import { links } from "./ui/Links";
 
 //image
 import Project1Webp from "../assets/project-1.webp";
@@ -28,8 +29,8 @@ function Project() {
             imgAvif={Project2Avif}
             title="Weather App"
             description="Get real-time weather data, forecasts, and location-based weather information."
-            link="https://kaushalsahu07.github.io/weatherapp/"
-            github="https://github.com/kaushalsahu07/weatherapp"
+            link={links.weatherApp}
+            github={links.weatherAppGithub}
             react={true}
             type={true}
             reactQuery={true}
@@ -41,8 +42,8 @@ function Project() {
             imgAvif={Project5Avif}
             title="SkictyNote"
             description="A simple and lightweight AI React.js Notes App that lets you create, view, edit, and delete notes"
-            link="https://skictynote.sahukaushal.tech/"
-            github="https://github.com/kaushalsahu07/notes"
+            link={links.skictyNote}
+            github={links.skictyNoteGithub}
             react={true}
             javascript={true}
             tailwindcss={true}
@@ -54,8 +55,8 @@ function Project() {
             title="Zora Ai - Chatbot"
             description="A modern, customizable React chatbot with real-time messaging and a responsive UI."
             bondText=""
-            link="https://zora.sahukaushal.tech/"
-            github="https://github.com/kaushalsahu07/chatbot"
+            link={links.zora}
+            github={links.zoraGithub}
             react={true}
             javascript={true}
             tailwindcss={true}
@@ -66,8 +67,8 @@ function Project() {
             imgAvif={Project1Avif}
             title="Car Website"
             description="Elecar is a simple car website template built with HTML, Tailwind Css, and JavaScript and it is Responsive design."
-            github="https://github.com/kaushalsahu07/elecar"
-            link="https://kaushalsahu07.github.io/elecar/code/index.html"
+            github={links.elecarGithub}
+            link={links.elecar}
             html={true}
             css={true}
             javascript={true}

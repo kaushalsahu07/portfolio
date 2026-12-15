@@ -3,6 +3,7 @@ import "../index.css";
 
 // Icons
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
 import {
   faGithub,
   faLinkedin,
@@ -18,6 +19,7 @@ import grid from "../assets/grid.svg";
 // UI Components
 import SpotlightCard from "./ui/SpotlightCard";
 import SkillsGrid from "./ui/SkillsGrid";
+import { links } from "./ui/Links";
 
 function About() {
   return (
@@ -118,7 +120,7 @@ function About() {
                 <div className="flex flex-wrap justify-center gap-3 mt-6 z-10">
                   <a
                     className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-[#6e5494] hover:text-white hover:shadow-[0_0_20px_rgba(110,84,148,0.2)]"
-                    href="https://github.com/kaushalsahu07"
+                    href={links.github}
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -130,7 +132,7 @@ function About() {
                   </a>
                   <a
                     className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-[#0A66C2] hover:text-[#0A66C2] hover:shadow-[0_0_20px_rgba(10,102,194,0.2)]"
-                    href="https://www.linkedin.com/in/sahukaushal"
+                    href={links.linkedin}
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -142,7 +144,7 @@ function About() {
                   </a>
                   <a
                     className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-[#E1306C] hover:text-[#E1306C] hover:shadow-[0_0_20px_rgba(225,48,108,0.2)]"
-                    href="https://www.instagram.com/cdkaushal/"
+                    href={links.instagram}
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -154,7 +156,7 @@ function About() {
                   </a>
                   <a
                     className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-neutral-500 hover:text-white hover:shadow-[0_0_20px_rgba(255,255,255,0.08)]"
-                    href="https://x.com/kaushalrsahu"
+                    href={links.x}
                     target="_blank"
                     rel="noreferrer"
                   >
@@ -163,6 +165,18 @@ function About() {
                       icon={faXTwitter}
                     />
                     Twitter
+                  </a>
+                  <a
+                    className="group w-[8.5rem] h-[3.5rem] flex items-center justify-center gap-2 text-amber-50/80 border border-neutral-800 bg-[var(--color-second)] rounded-xl text-sm font-medium transition-all duration-300 hover:border-neutral-200 hover:text-neutral-200 hover:shadow-[0_0_20px_rgba(255,255,255,0.08)]"
+                    href={`mailto:${links.email}`}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <FontAwesomeIcon
+                      className="text-lg transition-transform duration-300 group-hover:scale-110"
+                      icon={faEnvelope}
+                    />
+                    Email
                   </a>
                 </div>
               </div>
