@@ -1,10 +1,10 @@
 export const links = {
   github: "https://github.com/kaushalsahu07",
   linkedin: "https://linkedin.com/in/sahukaushal",
-  x: "https://x.com/kaushalrsahu",
+  x: "https://x.com/sahukaushall",
   email: "kaushalsahu.me@gmail.com",
   portfolio: "https://sahukaushal.tech",
-  instagram: "https://instagram.com/cdkaushal",
+  instagram: "https://instagram.com/sahukaushall",
   weatherApp: "https://weather.sahukaushal.tech/",
   weatherAppGithub: "https://github.com/kaushalsahu07/weatherapp",
   skictyNote: "https://skictynote.sahukaushal.tech/",
